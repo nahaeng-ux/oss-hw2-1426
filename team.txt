@@ -1,3 +1,4 @@
 project: oss-hw2-1426
 owner: heonahaeng
-status: draft
+status: main-heonahaeng
+
