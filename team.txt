@@ -1,4 +1,4 @@
 project: oss-hw2-1426
 owner: heonahaeng
-status: main-heonahaeng
+status: merged-1426 by heonahaeng
 
